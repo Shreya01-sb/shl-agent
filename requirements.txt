@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-google-genai
+google-generativeai
+faiss-cpu
+sentence-transformers
+beautifulsoup4
+requests
+python-dotenv
+pydantic
+numpy
+pandas
+rank-bm25
+lxml
+pytest
